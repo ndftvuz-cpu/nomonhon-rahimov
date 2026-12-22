@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nomonhon-rahimov.onrender.com/sitemap.xml
